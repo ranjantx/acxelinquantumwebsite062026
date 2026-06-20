@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acxelin Quantum — Trusted AI &amp; Quantum Readiness | Confidential Computing, PQC, Quantum Engineering</title>
+<meta name="description" content="Acxelin Quantum helps enterprises build Trusted AI and become Quantum Ready — engineering Confidential Computing, Post-Quantum Cryptography (NIST PQC), and Quantum solutions across AWS, Azure, Google Cloud, IBM, NVIDIA, Intel, AMD, and Qiskit.">
+<meta name="keywords" content="confidential computing services, post-quantum cryptography consulting, NIST PQC migration, FIPS 203, FIPS 204, FIPS 205, quantum-safe TLS, trusted execution environment, confidential AI, quantum algorithm development">
+<meta property="og:title" content="Acxelin Quantum — Trusted AI &amp; Quantum Readiness">
+<meta property="og:description" content="Acxelin Quantum helps enterprises build Trusted AI and become Quantum Ready.">
+<meta property="og:image" content="images/AQ-logo.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.acxelinquantum.com">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<!-- Favicon — replace with official files from acxelinquantum.com when available -->
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="canonical" href="https://www.acxelinquantum.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Acxelin Quantum LLC","url":"https://www.acxelinquantum.com","description":"Acxelin Quantum helps enterprises build Trusted AI and become Quantum Ready.","email":"info@acxelinquantum.com","telephone":"+1-408-816-6610","address":{"@type":"PostalAddress","streetAddress":"691 S Milpitas Blvd, Ste 217","addressLocality":"Milpitas","addressRegion":"CA","postalCode":"95035","addressCountry":"US"}}</script>
+<style>
+/* ── Reset ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#fff;color:#1e293b;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+
+/* ── Design tokens — LIGHT theme ── */
+:root{
+  --bg:       #ffffff;
+  --bg-alt:   #f8fafc;
+  --bg-card:  #ffffff;
+  --bg-dark:  #0d1a33;        /* dark footer/nav-scrolled */
+  --border:   #e2e8f0;
+  --border-md:#cbd5e1;
+  --blue:     #0055CC;        /* deeper blue — good contrast on white */
+  --blue-lt:  #0077ee;
+  --gold:     #CC9900;        /* logo gold #FFBF00 darkened for text contrast on white */
+  --gold-h:   #FFBF00;        /* exact logo gold — for hero, buttons, large accents */
+  --gold-bg:  #fffae8;        /* soft logo-gold tint for cards */
+  --red:      #dc2626;
+  --green:    #16a34a;
+  --violet:   #6d28d9;
+  --cyan:     #0891b2;
+  --text-1:   #0f172a;
+  --text-2:   #475569;
+  --text-3:   #94a3b8;
+  --font-d:   'Space Grotesk',system-ui,sans-serif;
+  --font-m:   'JetBrains Mono',monospace;
+  --r:        12px;
+  --r-lg:     20px;
+  --shadow-sm:0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.04);
+  --shadow:   0 4px 16px rgba(0,0,0,.08),0 2px 4px rgba(0,0,0,.04);
+  --shadow-lg:0 10px 40px rgba(0,0,0,.1),0 4px 12px rgba(0,0,0,.05);
+  --shadow-gold:0 4px 24px rgba(154,112,16,.18);
+  --shadow-blue:0 4px 24px rgba(0,85,204,.15);
+  --max-w:    1180px;
+  --ease:     .2s ease;
+}
+
+/* ── Typography ── */
+.font-d{font-family:var(--font-d)}
+h1,h2,h3,h4{font-family:var(--font-d);line-height:1.2;color:var(--text-1)}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:700;letter-spacing:-.025em}
+h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:700;letter-spacing:-.015em}
+h3{font-size:clamp(1rem,2vw,1.3rem);font-weight:600}
+h4{font-size:.9rem;font-weight:600}
+p{color:var(--text-2);line-height:1.78}
+
+/* ── "Quantum" always in dark gold ── */
+.q-word{color:var(--gold)!important;-webkit-text-fill-color:var(--gold)!important;font-style:inherit;font-weight:inherit}
+.q-word-lg{color:var(--gold-h)!important;-webkit-text-fill-color:var(--gold-h)!important}
+
+/* ── Layout ── */
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+.section{padding:88px 0}
+.section-sm{padding:60px 0}
+.text-center{text-align:center}
+.mt-2{margin-top:8px}.mt-4{margin-top:16px}.mt-6{margin-top:24px}.mt-8{margin-top:32px}
+.mb-4{margin-bottom:16px}.mb-8{margin-bottom:32px}
+
+/* ── Eyebrow ── */
+.eyebrow{font-family:var(--font-m);font-size:.7rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);display:inline-flex;align-items:center;gap:8px;margin-bottom:14px}
+.eyebrow::before{content:'';width:20px;height:2px;background:var(--blue);border-radius:1px}
+
+/* ── Buttons ── */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:8px;font-size:.925rem;font-weight:600;transition:var(--ease);white-space:nowrap}
+.btn-primary{background:linear-gradient(135deg,var(--blue),var(--blue-lt));color:#fff;box-shadow:var(--shadow-blue)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,85,204,.3)}
+.btn-outline{border:1.5px solid var(--border-md);color:var(--text-1);background:#fff}
+.btn-outline:hover{border-color:var(--blue);color:var(--blue);background:#f0f6ff}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-h));color:#fff;box-shadow:var(--shadow-gold)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(154,112,16,.35)}
+.btn-sm{padding:9px 20px;font-size:.85rem}
+
+/* ── Cards ── */
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:28px;box-shadow:var(--shadow-sm);transition:var(--ease)}
+.card:hover{border-color:var(--border-md);box-shadow:var(--shadow);transform:translateY(-2px)}
+
+/* ── Tags ── */
+.tag{display:inline-flex;align-items:center;padding:4px 12px;border-radius:99px;font-size:.72rem;font-weight:500;font-family:var(--font-m)}
+.tag-blue{background:#eff6ff;color:var(--blue);border:1px solid #bfdbfe}
+.tag-violet{background:#f5f3ff;color:var(--violet);border:1px solid #ddd6fe}
+.tag-cyan{background:#ecfeff;color:var(--cyan);border:1px solid #a5f3fc}
+.tag-green{background:#f0fdf4;color:var(--green);border:1px solid #bbf7d0}
+.tag-gold{background:var(--gold-bg);color:var(--gold);border:1px solid #fde68a}
+
+/* ════════════════════════════════════
+   TOOLTIP SYSTEM — mouse-following card
+════════════════════════════════════ */
+.tt{cursor:help;border-bottom:1.5px dashed var(--gold);color:inherit;display:inline}
+/* Shared floating card — created & populated entirely by JS, zero CSS inheritance */
+#page-tip{
+  position:fixed;z-index:10000;
+  background:#ffffff;
+  border:1px solid #cbd5e1;
+  border-radius:12px;
+  padding:16px 18px;
+  box-shadow:0 10px 40px rgba(0,0,0,.13),0 4px 12px rgba(0,0,0,.07);
+  pointer-events:none;
+  max-width:280px;
+  min-width:200px;
+  display:none;
+}
+.ptip-term{
+  font-family:'Space Grotesk',system-ui,sans-serif;
+  font-size:.92rem;
+  font-weight:700;
+  color:#B8860B;
+  margin-bottom:7px;
+  display:block;
+}
+.ptip-def{
+  font-size:.875rem;
+  color:#374151;
+  line-height:1.68;
+  display:block;
+}
+/* Journey node tooltip reuses #page-tip but with zone/title/list layout */
+.ptip-zone{font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:#94a3b8;margin-bottom:6px;display:block}
+.ptip-title{font-family:'Space Grotesk',system-ui,sans-serif;font-size:.95rem;font-weight:700;color:#B8860B;margin-bottom:10px;display:block}
+#page-tip ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+#page-tip li{font-size:.845rem;color:#374151;display:flex;align-items:flex-start;gap:8px;line-height:1.55}
+#page-tip li::before{content:'→';color:#B8860B;flex-shrink:0;font-weight:700}
+
+/* ════════════════════════════════════
+   NAVIGATION
+════════════════════════════════════ */
+#nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:.3s ease}
+#nav.scrolled{border-bottom-color:var(--border);box-shadow:var(--shadow-sm)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px}
+/* Logo — no filter: original black/gold/blue works perfectly on white */
+.nav-logo img{height:38px;width:auto;display:block}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-link{padding:8px 14px;border-radius:6px;font-size:.875rem;font-weight:500;color:var(--text-2);transition:var(--ease)}
+.nav-link:hover{color:var(--text-1);background:var(--bg-alt)}
+.nav-link.active{color:var(--blue);background:#eff6ff}
+.nav-cta{margin-left:10px}
+.nav-hamburger{display:none;flex-direction:column;gap:5px;padding:8px;cursor:pointer}
+.nav-hamburger span{display:block;width:22px;height:2px;background:var(--text-2);border-radius:2px;transition:var(--ease)}
+.nav-mobile{display:none;position:fixed;inset:0;top:66px;background:rgba(255,255,255,.98);backdrop-filter:blur(16px);padding:28px 24px;flex-direction:column;gap:4px;z-index:999;border-top:1px solid var(--border)}
+.nav-mobile.open{display:flex}
+.nav-mobile .nav-link{font-size:1.05rem;padding:14px 16px;border-bottom:1px solid var(--border);border-radius:0}
+
+/* ════════════════════════════════════
+   HERO
+════════════════════════════════════ */
+#hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:#fff}
+/* Subtle light mesh background */
+.hero-mesh{position:absolute;inset:0;background:
+  radial-gradient(ellipse 70% 60% at 60% 30%,rgba(0,85,204,.05) 0%,transparent 70%),
+  radial-gradient(ellipse 50% 40% at 10% 70%,rgba(154,112,16,.06) 0%,transparent 60%),
+  radial-gradient(ellipse 60% 50% at 90% 80%,rgba(109,40,217,.04) 0%,transparent 60%)}
+.hero-grid-dots{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(0,0,0,.06) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 30%,transparent 100%)}
+
+.hero-content{position:relative;z-index:2;padding-top:80px;padding-bottom:60px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 8px;background:var(--gold-bg);border:1px solid #FFDF80;border-radius:99px;margin-bottom:24px}
+.hero-badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold-h);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero-badge-text{font-size:.78rem;font-weight:600;color:var(--gold);font-family:var(--font-m);letter-spacing:.05em}
+
+/* Hero headline */
+.hero-h1{margin-bottom:20px;line-height:1.12}
+.hero-line-1{color:var(--text-1);display:block}
+.hero-line-2{display:block;margin-top:4px}
+/* "Quantum" in hero gets the brighter gold */
+.hero-q{color:var(--gold-h);-webkit-text-fill-color:var(--gold-h)}
+/* "Ready." in blue */
+.hero-ready{color:var(--blue);-webkit-text-fill-color:var(--blue)}
+
+.hero-sub{font-size:1.1rem;max-width:560px;margin-bottom:36px;color:var(--text-2);line-height:1.8}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:52px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:36px}
+.stat-num{font-family:var(--font-d);font-size:1.7rem;font-weight:700;color:var(--text-1)}
+.stat-num span{color:var(--gold-h)}
+.stat-label{font-size:.72rem;color:var(--text-3);letter-spacing:.06em;text-transform:uppercase;font-family:var(--font-m);margin-top:2px}
+
+/* Platform strip */
+.hero-platforms{position:relative;z-index:2;padding:20px 0;border-top:1px solid var(--border);margin-top:52px}
+.hero-platforms-label{font-size:.68rem;color:var(--text-3);font-family:var(--font-m);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.platform-row{display:flex;flex-wrap:wrap;gap:8px}
+.platform-chip{padding:5px 12px;background:var(--bg-alt);border:1px solid var(--border);border-radius:6px;font-size:.78rem;font-family:var(--font-m);color:var(--text-2);transition:var(--ease)}
+.platform-chip:hover{color:var(--text-1);border-color:var(--border-md);background:#fff;box-shadow:var(--shadow-sm)}
+
+/* ════════════════════════════════════
+   WHY NOW
+════════════════════════════════════ */
+#why-now{background:var(--bg-alt)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.threat-list{margin-top:24px;display:flex;flex-direction:column;gap:10px}
+.threat-item{display:flex;align-items:flex-start;gap:14px;padding:16px;border:1px solid var(--border);border-radius:var(--r);background:#fff;box-shadow:var(--shadow-sm);transition:var(--ease)}
+.threat-item:hover{border-color:#fca5a5;box-shadow:0 4px 16px rgba(220,38,38,.08)}
+.threat-icon{width:32px;height:32px;border-radius:8px;background:#fef2f2;border:1px solid #fecaca;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:13px}
+.threat-text{font-size:.875rem;color:var(--text-2);line-height:1.65}
+.threat-text strong{color:var(--text-1);display:block;font-size:.875rem;margin-bottom:2px}
+.opp-panel{background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;box-shadow:var(--shadow)}
+.opp-panel-title{font-family:var(--font-d);font-size:1.05rem;font-weight:700;color:var(--text-1);margin-bottom:22px;display:flex;align-items:flex-start;gap:10px;line-height:1.4}
+.opp-list{display:flex;flex-direction:column;gap:12px}
+.opp-item{display:flex;align-items:flex-start;gap:10px}
+.opp-check{width:18px;height:18px;border-radius:50%;background:#f0fdf4;border:1.5px solid #86efac;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:3px;font-size:9px;color:var(--green);font-weight:700}
+.opp-text{font-size:.875rem;color:var(--text-2);line-height:1.65}
+.opp-footer{margin-top:20px;padding-top:18px;border-top:1px solid var(--border);font-size:.82rem;color:var(--text-3);font-style:italic}
+
+/* ════════════════════════════════════
+   CHALLENGES
+════════════════════════════════════ */
+#challenges{background:#fff}
+.challenge-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.challenge-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:24px;box-shadow:var(--shadow-sm);transition:var(--ease);cursor:pointer}
+.challenge-card:hover{border-color:var(--gold);box-shadow:var(--shadow-gold);transform:translateY(-3px)}
+.challenge-num{font-family:var(--font-m);font-size:.68rem;color:var(--gold);margin-bottom:10px}
+.challenge-title{font-family:var(--font-d);font-size:.95rem;font-weight:700;color:var(--text-1);margin-bottom:7px}
+.challenge-desc{font-size:.84rem;color:var(--text-2);line-height:1.65}
+.challenge-arrow{color:var(--gold);font-size:.78rem;margin-top:14px;opacity:0;transition:var(--ease)}
+.challenge-card:hover .challenge-arrow{opacity:1}
+
+/* ════════════════════════════════════
+   SOLUTIONS / OUTCOME CARDS
+════════════════════════════════════ */
+#solutions{background:var(--bg-alt)}
+/* Quick-jump nav row */
+.sol-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:44px}
+.sol-nav-link{padding:9px 18px;border-radius:99px;font-size:.82rem;font-weight:600;font-family:var(--font-m);border:1.5px solid var(--border-md);color:var(--text-2);background:#fff;transition:var(--ease);white-space:nowrap}
+.sol-nav-link:hover{border-color:var(--gold);color:var(--gold);background:var(--gold-bg)}
+.sol-nav-link.c-blue{color:var(--blue);border-color:#bfdbfe;background:#eff6ff}
+.sol-nav-link.c-blue:hover{border-color:var(--blue);background:#e0ecff}
+.sol-nav-link.c-violet{color:var(--violet);border-color:#ddd6fe;background:#f5f3ff}
+.sol-nav-link.c-violet:hover{border-color:var(--violet);background:#ede9fe}
+.sol-nav-link.c-cyan{color:var(--cyan);border-color:#a5f3fc;background:#ecfeff}
+.sol-nav-link.c-cyan:hover{border-color:var(--cyan);background:#cffafe}
+.sol-nav-link.c-gold{color:var(--gold);border-color:#fde68a;background:var(--gold-bg)}
+.sol-nav-link.c-gold:hover{border-color:var(--gold);background:#fef3c7}
+/* 2×2 cards grid */
+.sol-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.sol-card{background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;box-shadow:var(--shadow-sm);transition:var(--ease);scroll-margin-top:90px}
+.sol-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.sol-card-blue{border-top:3px solid var(--blue)}
+.sol-card-violet{border-top:3px solid var(--violet)}
+.sol-card-cyan{border-top:3px solid var(--cyan)}
+.sol-card-gold{border-top:3px solid var(--gold)}
+.sol-num{font-family:var(--font-m);font-size:.68rem;color:var(--text-3);letter-spacing:.1em;margin-bottom:8px}
+.sol-card h3{font-size:1.15rem;margin-bottom:8px}
+.sol-card>p{font-size:.875rem;color:var(--text-2);line-height:1.7;margin-bottom:18px}
+.sol-biz{border-top:1px solid var(--border);padding-top:16px;margin-bottom:18px}
+.sol-biz-label{font-family:var(--font-m);font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-3);margin-bottom:10px}
+.sol-biz ul{display:flex;flex-direction:column;gap:7px}
+.sol-biz li{display:flex;align-items:flex-start;gap:8px;font-size:.845rem;color:var(--text-2);line-height:1.55}
+.sol-biz li::before{content:'→';flex-shrink:0;font-weight:700;margin-top:1px}
+.blue-arrow::before{color:var(--blue)}
+.violet-arrow::before{color:var(--violet)}
+.cyan-arrow::before{color:var(--cyan)}
+.gold-arrow::before{color:var(--gold)}
+.sol-tech{margin-top:14px}
+.sol-tech-label{font-family:var(--font-m);font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-3);margin-bottom:8px}
+.tech-tags{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:768px){.sol-cards{grid-template-columns:1fr}.sol-nav{justify-content:center}}
+
+/* ════════════════════════════════════
+   HOW WE WORK
+════════════════════════════════════ */
+#how{background:#fff}
+.how-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
+.how-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:28px;box-shadow:var(--shadow-sm);transition:var(--ease)}
+.how-card:hover{box-shadow:var(--shadow);border-color:var(--border-md);transform:translateY(-2px)}
+.how-label{font-family:var(--font-m);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:4px;display:inline-block;margin-bottom:14px;font-weight:500}
+.lbl-with{color:var(--blue);background:#eff6ff;border:1px solid #bfdbfe}
+.lbl-through{color:var(--violet);background:#f5f3ff;border:1px solid #ddd6fe}
+.lbl-along{color:var(--cyan);background:#ecfeff;border:1px solid #a5f3fc}
+.lbl-above{color:var(--green);background:#f0fdf4;border:1px solid #bbf7d0}
+.how-card h3{margin-bottom:8px}
+.how-card p{font-size:.875rem}
+
+/* ════════════════════════════════════
+   BRIDGE
+════════════════════════════════════ */
+#bridge{background:var(--bg-alt)}
+/* Journey animation container */
+.journey-wrap{margin-top:44px;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);line-height:0}
+.journey-wrap svg{width:100%;display:block;border-radius:18px}
+/* Journey node tooltip */
+/* journey tooltip now uses #page-tip */
+
+/* ════════════════════════════════════
+   PLATFORMS
+════════════════════════════════════ */
+#platforms{background:#fff}
+.platform-section{margin-bottom:28px}
+.platform-section-title{font-family:var(--font-m);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.platform-section-title::after{content:'';flex:1;height:1px;background:var(--border)}
+.plat-chips{display:flex;flex-wrap:wrap;gap:8px}
+.plat-chip{padding:8px 18px;background:#fff;border:1px solid var(--border);border-radius:var(--r);font-size:.84rem;font-family:var(--font-m);color:var(--text-2);box-shadow:var(--shadow-sm);transition:var(--ease)}
+.plat-chip:hover{color:var(--text-1);border-color:var(--blue);background:#f0f6ff;box-shadow:var(--shadow-blue)}
+
+/* ════════════════════════════════════
+   GLOSSARY — hidden; hover tooltips active
+════════════════════════════════════ */
+#glossary{display:none}
+
+/* ════════════════════════════════════
+   FAQ
+════════════════════════════════════ */
+#faq{background:var(--bg-alt)}
+.faq-list{max-width:760px;margin:44px auto 0}
+.faq-item{border-bottom:1px solid var(--border);background:#fff;border-radius:var(--r);margin-bottom:8px;box-shadow:var(--shadow-sm);overflow:hidden}
+.faq-item:last-child{border-bottom-color:var(--border)}
+.faq-question{width:100%;display:flex;align-items:center;justify-content:space-between;padding:18px 22px;cursor:pointer;text-align:left;font-family:var(--font-d);font-size:.95rem;font-weight:600;color:var(--text-1);transition:var(--ease);gap:14px}
+.faq-question:hover{color:var(--gold)}
+.faq-icon{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--border-md);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:var(--ease);font-size:.85rem;color:var(--text-3)}
+.faq-item.open .faq-icon{background:var(--gold-bg);border-color:var(--gold-h);color:var(--gold);transform:rotate(45deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:.35s ease}
+.faq-item.open .faq-answer{max-height:400px}
+.faq-answer-inner{padding:0 22px 20px;font-size:.9rem;color:var(--text-2);line-height:1.8;border-top:1px solid var(--border)}
+.faq-item.open .faq-answer-inner{padding-top:14px}
+
+/* ════════════════════════════════════
+   CONTACT
+════════════════════════════════════ */
+#contact{background:#fff}
+.contact-hero{text-align:center;max-width:580px;margin:0 auto 40px}
+
+/* 4 contact items — one horizontal row */
+.cinfo-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:36px}
+.cinfo{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:16px 14px;box-shadow:var(--shadow-sm);transition:var(--ease);display:flex;flex-direction:column;gap:3px}
+.cinfo:hover{box-shadow:var(--shadow);border-color:var(--border-md);transform:translateY(-2px)}
+a.cinfo{text-decoration:none;cursor:pointer}
+a.cinfo:hover .cinfo-val{color:var(--blue)}
+.cinfo-icon{font-size:18px;margin-bottom:4px}
+.cinfo-label{font-family:var(--font-m);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);font-weight:500}
+.cinfo-val{font-size:.84rem;color:var(--text-1);font-weight:600;line-height:1.4}
+.cinfo-sub{font-size:.72rem;color:var(--text-3)}
+/* "Book a Meeting" — gold highlight */
+.cinfo-book{border-color:var(--gold);background:var(--gold-bg)}
+.cinfo-book:hover{box-shadow:var(--shadow-gold);border-color:var(--gold-h)}
+.cinfo-book .cinfo-val{color:var(--gold)}
+.cinfo-book .cinfo-label{color:var(--gold)}
+
+/* Compact form */
+.form-wrap{background:var(--bg-alt);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;box-shadow:var(--shadow-sm)}
+.form-wrap h3{margin-bottom:3px;font-size:1.1rem}
+.form-wrap>p{font-size:.8rem;color:var(--text-3);margin-bottom:20px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fgrid-full{grid-column:1/-1}
+.ffield{display:flex;flex-direction:column;gap:3px}
+.flabel{font-size:.7rem;font-weight:600;color:var(--text-2);font-family:var(--font-m);letter-spacing:.04em}
+.flabel em{color:var(--red);font-style:normal;margin-left:2px}
+.finput,.fselect,.ftextarea{width:100%;background:#fff;border:1.5px solid var(--border);border-radius:7px;padding:9px 12px;color:var(--text-1);font-size:.875rem;font-family:inherit;outline:none;transition:var(--ease)}
+.finput:focus,.fselect:focus,.ftextarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(154,112,16,.1)}
+.finput.err,.fselect.err,.ftextarea.err{border-color:var(--red);background:#fff8f8}
+.ferr{font-size:.7rem;color:var(--red);min-height:13px}
+.fselect{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2394a3b8' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:34px;cursor:pointer}
+.ftextarea{resize:vertical;min-height:68px;line-height:1.55}
+.fsubmit{width:100%;padding:12px;font-size:.9rem;font-weight:700;border-radius:7px;background:linear-gradient(135deg,var(--gold),var(--gold-h));color:#fff;border:none;cursor:pointer;transition:var(--ease);letter-spacing:.03em;box-shadow:var(--shadow-gold)}
+.fsubmit:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(154,112,16,.4)}
+.form-success{display:none;text-align:center;padding:24px 16px}
+.form-success-icon{font-size:2.2rem;color:var(--green);margin-bottom:8px}
+.form-success h4{font-family:var(--font-d);font-size:1.05rem;color:var(--green);margin-bottom:5px}
+.form-success p{font-size:.84rem;color:var(--text-3)}
+
+/* ════════════════════════════════════
+   FOOTER — white background
+════════════════════════════════════ */
+#footer{background:#fff;border-top:1px solid var(--border);color:var(--text-1);padding:56px 0 36px}
+#footer h4{font-family:var(--font-m);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);margin-bottom:18px}
+#footer p{color:var(--text-2)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-logo img{height:34px;display:block}
+.footer-tagline{font-size:.84rem;color:var(--text-2);margin-top:14px;max-width:280px;line-height:1.75}
+.footer-links{display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:.84rem;color:var(--text-2);transition:var(--ease)}
+.footer-links a:hover{color:var(--gold)}
+.social-links{display:flex;gap:8px;margin-top:18px}
+.social-link{width:32px;height:32px;border-radius:7px;background:var(--bg-alt);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--text-3);transition:var(--ease)}
+.social-link:hover{border-color:var(--gold);color:var(--gold);background:var(--gold-bg)}
+.social-link svg{width:15px;height:15px}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;padding-top:28px;border-top:1px solid var(--border);flex-wrap:wrap;gap:12px}
+.footer-bottom-text{font-size:.76rem;color:var(--text-3)}
+.footer-group{font-size:.76rem;color:var(--text-3)}
+.footer-group span{color:var(--gold)}
+
+/* ════════════════════════════════════
+   JOURNEY CARDS (below SVG)
+════════════════════════════════════ */
+.journey-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.jcard{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:18px 16px;box-shadow:var(--shadow-sm)}
+.jcard-gold{border-top:3px solid var(--gold-h);background:var(--gold-bg)}
+.jcard-zone{font-family:var(--font-m);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-3);margin-bottom:8px}
+.jcard-gold .jcard-zone{color:var(--gold)}
+.jcard-title{font-family:var(--font-d);font-size:.88rem;font-weight:700;color:var(--text-1);margin-bottom:10px;line-height:1.3}
+.jcard-gold .jcard-title{color:var(--gold)}
+.jcard-list{list-style:none;display:flex;flex-direction:column;gap:6px}
+.jcard-list li{font-size:.78rem;color:var(--text-2);line-height:1.5;padding-left:14px;position:relative}
+.jcard-list li::before{content:'→';position:absolute;left:0;color:var(--text-3);font-weight:700}
+.jcard-gold .jcard-list li::before{color:var(--gold)}
+@media(max-width:768px){.journey-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.journey-cards{grid-template-columns:1fr}}
+
+/* ════════════════════════════════════
+   SCROLL ANIMATIONS
+════════════════════════════════════ */
+.reveal{opacity:0;transform:translateY(24px);transition:.65s cubic-bezier(.22,1,.36,1)}
+.reveal.visible{opacity:1;transform:none}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
+
+/* ── Scroll-to-top ── */
+#scroll-top{position:fixed;bottom:24px;right:24px;width:38px;height:38px;background:#fff;border:1.5px solid var(--border-md);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(10px);transition:.3s ease;z-index:500;color:var(--gold);box-shadow:var(--shadow);font-size:15px}
+#scroll-top.show{opacity:1;transform:translateY(0)}
+#scroll-top:hover{border-color:var(--gold);background:var(--gold-bg)}
+
+/* ════════════════════════════════════
+   RESPONSIVE
+════════════════════════════════════ */
+@media(max-width:1024px){
+  .why-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cinfo-row{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .section{padding:60px 0}
+  .nav-links,.nav-cta{display:none}
+  .nav-hamburger{display:flex}
+  .how-grid,.challenge-grid{grid-template-columns:1fr}
+.fgrid{grid-template-columns:1fr}
+  .fgrid-full{grid-column:1}
+  .hero-stats{gap:20px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  h1{font-size:1.9rem}
+  h2{font-size:1.5rem}
+  .btn{padding:10px 18px;font-size:.84rem}
+  .cinfo-row{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav id="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Acxelin Quantum Home">
+        <img src="images/AQ-logo.png" alt="Acxelin Quantum" onerror="this.style.display='none'">
+      </a>
+      <div class="nav-links">
+        <a href="#solutions" class="nav-link">Solutions</a>
+        <a href="#why-now" class="nav-link">Why Now</a>
+        <a href="#how" class="nav-link">How We Work</a>
+        <a href="#platforms" class="nav-link">Platforms</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </div>
+      <a href="#contact" class="btn btn-primary btn-sm nav-cta">Talk to an Expert</a>
+      <div class="nav-hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <div class="nav-mobile" id="mobile-menu">
+    <a href="#solutions" class="nav-link">Solutions</a>
+    <a href="#why-now" class="nav-link">Why Now</a>
+    <a href="#how" class="nav-link">How We Work</a>
+    <a href="#platforms" class="nav-link">Platforms</a>
+    <a href="#faq" class="nav-link">FAQ</a>
+    <a href="#contact" class="btn btn-primary" style="margin-top:14px;justify-content:center">Talk to an Expert</a>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-mesh"></div>
+  <div class="hero-grid-dots"></div>
+  <div class="container" style="width:100%;position:relative;z-index:2">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        <span class="hero-badge-text">Trusted AI · Quantum Readiness Engineering</span>
+      </div>
+      <h1 class="hero-h1 reveal">
+        <span class="hero-line-1">Trusted AI.</span>
+        <span class="hero-line-2"><span class="hero-q q-word-lg">Quantum</span> <span class="hero-ready">Ready.</span></span>
+      </h1>
+      <p class="hero-sub reveal reveal-delay-1">Secure your data, models, and applications today.<br>Prepare for the quantum era tomorrow.</p>
+      <p style="font-size:.92rem;max-width:540px;margin-bottom:36px;color:var(--text-2);line-height:1.8" class="reveal reveal-delay-2">Acxelin Quantum helps organizations design, implement, and adopt <span class="tt" tabindex="0" data-term="Confidential Computing" data-def="Isolates workloads in hardware-protected enclaves so data stays encrypted even during computation — not just at rest or in transit.">Confidential Computing</span>, Quantum Security, and Quantum Technologies to build trusted AI systems and future-ready digital platforms.</p>
+      <div class="hero-cta reveal reveal-delay-2">
+        <a href="#contact" class="btn btn-primary">Talk to an Expert <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+        <a href="#solutions" class="btn btn-outline">Explore Solutions</a>
+      </div>
+      <div class="hero-stats reveal reveal-delay-3">
+        <div><div class="stat-num">4<span>+</span></div><div class="stat-label">Outcome Areas</div></div>
+        <div><div class="stat-num">15<span>+</span></div><div class="stat-label">Platform Partners</div></div>
+        <div><div class="stat-num">3<span>x</span></div><div class="stat-label">Technology Horizons</div></div>
+      </div>
+    </div>
+    <div class="hero-platforms reveal">
+      <div class="hero-platforms-label">We engineer on</div>
+      <div class="platform-row">
+        <span class="platform-chip">AWS</span><span class="platform-chip">Azure</span>
+        <span class="platform-chip">Google Cloud</span><span class="platform-chip">IBM</span>
+        <span class="platform-chip">NVIDIA H100/H200</span><span class="platform-chip">Intel TDX</span>
+        <span class="platform-chip">AMD SEV-SNP</span><span class="platform-chip">Confidential.ai</span>
+        <span class="platform-chip">Qiskit</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY NOW ══ -->
+<section id="why-now" class="section">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <div class="eyebrow reveal">Why Enterprises Must Act Now</div>
+        <h2 class="reveal reveal-delay-1">The threat is already here — quantum is just the deadline.</h2>
+        <p class="mt-4 reveal reveal-delay-2">The immediate problem is not quantum computing itself. It is what AI, agentic systems, and aging cryptography are already doing to your attack surface.</p>
+        <div class="threat-list mt-6">
+          <div class="threat-item reveal"><div class="threat-icon">⚠</div><div class="threat-text"><strong>AI expands the attack surface</strong>Data has never been more valuable — or more exposed in use. Model weights are the new IP; weight theft is the new data breach.</div></div>
+          <div class="threat-item reveal reveal-delay-1"><div class="threat-icon">⚠</div><div class="threat-text"><strong><span class="tt" tabindex="0" data-term="HNDL" data-def="Adversaries capture encrypted traffic today, expecting to decrypt it once cryptographically relevant quantum computers exist.">Harvest Now, Decrypt Later</span></strong>Encrypted traffic captured today can be decrypted after <span class="tt" tabindex="0" data-term="Q-Day" data-def="The moment quantum computers can break RSA-2048/ECC-256. Most agencies plan PQC migration to complete before 2030–2035.">Q-Day</span>.</div></div>
+          <div class="threat-item reveal reveal-delay-2"><div class="threat-icon">⚠</div><div class="threat-text"><strong>Regulatory deadlines are set</strong>NSA CNSA 2.0, NIST, and EU regulators have published <span class="tt" tabindex="0" data-term="Post-Quantum Cryptography" data-def="Algorithms (lattice, hash, code-based) standardized as FIPS 203/204/205, believed secure against quantum computer attacks.">PQC</span> migration timelines.</div></div>
+          <div class="threat-item reveal reveal-delay-3"><div class="threat-icon">⚠</div><div class="threat-text"><strong>Agentic AI amplifies blast radius</strong>AI agents making autonomous decisions create new attack vectors — prompt injection, tool abuse, unaudited actions at scale.</div></div>
+        </div>
+      </div>
+      <div class="opp-panel reveal reveal-delay-1">
+        <div class="opp-panel-title"><span style="font-size:20px;flex-shrink:0">🔐</span><span><span class="tt" tabindex="0" data-term="Confidential Computing" data-def="Hardware-protected enclaves where data stays encrypted even during computation on shared cloud infrastructure.">Confidential Computing</span> is the bridge between AI and Quantum</span></div>
+        <div class="opp-list">
+          <div class="opp-item"><div class="opp-check">✓</div><div class="opp-text"><span class="tt" tabindex="0" data-term="Trusted Execution Environment" data-def="CPU/GPU-enforced secure region (Intel TDX, AMD SEV-SNP, NVIDIA H100 CC) shielding code and data from the host OS and operator.">TEEs</span> become foundational to AI infrastructure</div></div>
+          <div class="opp-item"><div class="opp-check">✓</div><div class="opp-text"><span class="tt" tabindex="0" data-term="Confidential AI" data-def="Applies confidential computing to AI pipelines so training data, model weights, prompts, and inference stay encrypted in multi-tenant cloud GPUs.">Confidential AI</span> unlocks data collaboration previously impossible</div></div>
+          <div class="opp-item"><div class="opp-check">✓</div><div class="opp-text"><span class="tt" tabindex="0" data-term="Crypto-Agility" data-def="Designing systems so encryption primitives can be swapped quickly — makes PQC migration a config change, not a rewrite.">Crypto-agility</span> makes the PQC migration a config change, not a rewrite</div></div>
+          <div class="opp-item"><div class="opp-check">✓</div><div class="opp-text">Post-Quantum Cryptography protects data with multi-year secrecy lifetimes</div></div>
+          <div class="opp-item"><div class="opp-check">✓</div><div class="opp-text">Hybrid classical-quantum workflows deliver advantage where it exists today</div></div>
+          <div class="opp-item"><div class="opp-check">✓</div><div class="opp-text">Early movers earn customer, regulator, and partner trust</div></div>
+        </div>
+        <div class="opp-footer">Become Quantum Ready long before Quantum Computing becomes mainstream.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHALLENGES ══ -->
+<section id="challenges" class="section-sm">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="eyebrow" style="justify-content:center">Business Challenges We Solve</div>
+      <h2>What challenge are you solving?</h2>
+      <p class="mt-4" style="max-width:500px;margin-left:auto;margin-right:auto">Select the challenge that best matches your situation — and see how Acxelin Quantum addresses it.</p>
+    </div>
+    <div class="challenge-grid">
+      <div class="challenge-card reveal"><div class="challenge-num">01</div><div class="challenge-title">Protect AI Training Data</div><div class="challenge-desc">Train models on sensitive data without exposing it to cloud operators or other tenants.</div><div class="challenge-arrow">→ See how</div></div>
+      <div class="challenge-card reveal reveal-delay-1"><div class="challenge-num">02</div><div class="challenge-title">Protect AI Models (IP)</div><div class="challenge-desc">Stop weight exfiltration and tampering. Treat your model as the high-value IP it is.</div><div class="challenge-arrow">→ See how</div></div>
+      <div class="challenge-card reveal reveal-delay-2"><div class="challenge-num">03</div><div class="challenge-title">Secure AI Inference</div><div class="challenge-desc">Run predictions where neither the prompt nor the weights are visible to either party.</div><div class="challenge-arrow">→ See how</div></div>
+      <div class="challenge-card reveal reveal-delay-1"><div class="challenge-num">04</div><div class="challenge-title">Prepare for Quantum Threats</div><div class="challenge-desc">Defend against "Harvest Now, Decrypt Later." Migrate to NIST PQC before Q-Day.</div><div class="challenge-arrow">→ See how</div></div>
+      <div class="challenge-card reveal reveal-delay-2"><div class="challenge-num">05</div><div class="challenge-title">Modernize Security Architecture</div><div class="challenge-desc">Build a trusted foundation for cloud, edge, agentic AI, and future quantum environments.</div><div class="challenge-arrow">→ See how</div></div>
+      <div class="challenge-card reveal reveal-delay-3"><div class="challenge-num">06</div><div class="challenge-title">Protect Business Intelligence</div><div class="challenge-desc">Keep sensitive business information within your trusted enclave — never expose it to untrusted cloud operators.</div><div class="challenge-arrow">→ See how</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SOLUTIONS ══ -->
+<section id="solutions" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="eyebrow" style="justify-content:center">What We Deliver</div>
+      <h2>Outcomes first. Technology second.</h2>
+      <p class="mt-4" style="max-width:540px;margin-left:auto;margin-right:auto">We design, build, secure, deploy, and operate solutions across AWS, Azure, Google Cloud, IBM, NVIDIA, Intel, AMD, and quantum providers. We own no infrastructure. Your data stays with you.</p>
+    </div>
+    <!-- Quick-jump horizontal nav -->
+    <div class="sol-nav reveal mt-8">
+      <a href="#sol-1" class="sol-nav-link c-blue">01 Trusted AI</a>
+      <a href="#sol-2" class="sol-nav-link c-violet">02 Quantum Security</a>
+      <a href="#sol-3" class="sol-nav-link c-cyan">03 Quantum Engineering</a>
+      <a href="#sol-4" class="sol-nav-link c-gold">04 Enterprise Architecture</a>
+    </div>
+    <!-- 4 always-visible cards -->
+    <div class="sol-cards">
+
+      <!-- Card 1 — Trusted AI -->
+      <div class="sol-card sol-card-blue reveal" id="sol-1">
+        <div class="sol-num">Outcome 01</div>
+        <h3>Trusted AI Infrastructure</h3>
+        <p>Secure execution environments for AI workloads — powered by <span class="tt" tabindex="0" data-term="Confidential Computing" data-def="Hardware-protected enclaves where data stays encrypted even during computation on shared cloud infrastructure.">Confidential Computing</span>.</p>
+        <div class="sol-biz">
+          <div class="sol-biz-label">Business Outcomes</div>
+          <ul>
+            <li class="blue-arrow">Secure model training on sensitive data</li>
+            <li class="blue-arrow">Protected inference for regulated workloads</li>
+            <li class="blue-arrow">Cross-party data collaboration without exposure</li>
+            <li class="blue-arrow">Multi-cloud deployment with consistent guarantees</li>
+          </ul>
+        </div>
+        <div class="sol-tech">
+          <div class="sol-tech-label">Enabling Technology</div>
+          <div class="tech-tags">
+            <span class="tag tag-blue">Confidential Computing</span><span class="tag tag-blue">TEEs</span><span class="tag tag-blue">Confidential AI</span><span class="tag tag-blue">Model Weight Protection</span><span class="tag tag-blue">Secure Inference</span><span class="tag tag-blue">AWS Nitro Enclaves</span><span class="tag tag-blue">Azure Confidential VMs</span><span class="tag tag-blue">NVIDIA H100 CC</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 — Quantum Security -->
+      <div class="sol-card sol-card-violet reveal reveal-delay-1" id="sol-2">
+        <div class="sol-num">Outcome 02</div>
+        <h3>Quantum Security Readiness</h3>
+        <p>Prepare cryptographic infrastructure for the quantum era — without disrupting the business.</p>
+        <div class="sol-biz">
+          <div class="sol-biz-label">Business Outcomes</div>
+          <ul>
+            <li class="violet-arrow">PQC migration planning and crypto inventory</li>
+            <li class="violet-arrow">Quantum risk assessment for HNDL exposure</li>
+            <li class="violet-arrow">Crypto-agility roadmap across PKI, TLS, mTLS, IPSec</li>
+            <li class="violet-arrow">Regulatory preparedness (CNSA 2.0, NIST, EU)</li>
+          </ul>
+        </div>
+        <div class="sol-tech">
+          <div class="sol-tech-label">Enabling Technology</div>
+          <div class="tech-tags">
+            <span class="tag tag-violet">Post-Quantum Cryptography</span><span class="tag tag-violet">NIST PQC (FIPS 203/204/205)</span><span class="tag tag-violet">ML-KEM</span><span class="tag tag-violet">ML-DSA</span><span class="tag tag-violet">PQC-secure TLS</span><span class="tag tag-violet">mTLS</span><span class="tag tag-violet">Crypto-agility</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 — Quantum Engineering -->
+      <div class="sol-card sol-card-cyan reveal reveal-delay-2" id="sol-3">
+        <div class="sol-num">Outcome 03</div>
+        <h3>Quantum Solutions Engineering</h3>
+        <p>Build, test, and evaluate quantum-enabled applications across the full stack.</p>
+        <div class="sol-biz">
+          <div class="sol-biz-label">Business Outcomes</div>
+          <ul>
+            <li class="cyan-arrow">Optimization and simulation prototypes</li>
+            <li class="cyan-arrow">Quantum and hybrid ML pilots</li>
+            <li class="cyan-arrow">Industry-specific algorithm development</li>
+            <li class="cyan-arrow">Benchmarking across providers and backends</li>
+          </ul>
+        </div>
+        <div class="sol-tech">
+          <div class="sol-tech-label">Enabling Technology</div>
+          <div class="tech-tags">
+            <span class="tag tag-cyan">Quantum Algorithms</span><span class="tag tag-cyan">Quantum Machine Learning</span><span class="tag tag-cyan">Quantum Federated Learning</span><span class="tag tag-cyan">Hybrid Classical-Quantum</span><span class="tag tag-cyan">IBM Quantum</span><span class="tag tag-cyan">AWS Braket</span><span class="tag tag-cyan">Azure Quantum</span><span class="tag tag-cyan">Qiskit</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 — Enterprise Architecture -->
+      <div class="sol-card sol-card-gold reveal reveal-delay-3" id="sol-4">
+        <div class="sol-num">Outcome 04</div>
+        <h3>Enterprise Architecture for Emerging Tech</h3>
+        <p>Align business strategy with AI, Confidential Computing, and Quantum initiatives.</p>
+        <div class="sol-biz">
+          <div class="sol-biz-label">Business Outcomes</div>
+          <ul>
+            <li class="gold-arrow">Technology roadmap and adoption strategy</li>
+            <li class="gold-arrow">Architecture modernization for AI and PQC</li>
+            <li class="gold-arrow">Governance, risk, and compliance frameworks</li>
+            <li class="gold-arrow">Vendor and platform selection</li>
+          </ul>
+        </div>
+        <div class="sol-tech">
+          <div class="sol-tech-label">Enabling Technology</div>
+          <div class="tech-tags">
+            <span class="tag tag-gold">Confidential Reference Architecture</span><span class="tag tag-gold">Agentic AI Security</span><span class="tag tag-gold">GRC Frameworks</span><span class="tag tag-gold">Roadmap Planning</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW WE WORK ══ -->
+<section id="how" class="section">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">How We Work</div>
+      <h2>An ecosystem model, not a service desk.</h2>
+      <p class="mt-4" style="max-width:540px">Emerging technology adoption requires collaboration across technology providers, enterprises, system integrators, and industry partners.</p>
+    </div>
+    <div class="how-grid mt-8">
+      <div class="how-card reveal"><div class="how-label lbl-with">Work With</div><h3>Technology Providers</h3><p>We extend product and engineering teams at hyperscalers, chip vendors, and quantum platforms — building reference architectures, accelerators, and go-to-market motions.</p></div>
+      <div class="how-card reveal reveal-delay-1"><div class="how-label lbl-through">Work Through</div><h3>Enterprise Customers</h3><p>We implement, integrate, customize, and operationalize Confidential Computing and PQC solutions on the platforms you already use.</p></div>
+      <div class="how-card reveal reveal-delay-2"><div class="how-label lbl-along">Work Along</div><h3>Ecosystem Partners</h3><p>We co-create with system integrators, ISVs, and channel partners to bring trusted AI and quantum-ready solutions to joint customers.</p></div>
+      <div class="how-card reveal reveal-delay-3"><div class="how-label lbl-above">Work Above</div><h3>Solution Accelerators</h3><p>Reusable IP, blueprints, and reference implementations — so customers reach trusted AI and quantum-safe production in months, not years.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BRIDGE / JOURNEY ══ -->
+<section id="bridge" class="section-sm">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="eyebrow" style="justify-content:center">Why Acxelin Quantum</div>
+      <h2>The Enterprise Journey We Engineer</h2>
+      <p class="mt-4" style="max-width:540px;margin:10px auto 0">We guide enterprises from today's cloud and AI infrastructure through the Confidential Computing bridge and onward to a quantum-ready future — without replacing what you have.</p>
+    </div>
+
+    <!-- Animated journey diagram -->
+    <div class="journey-wrap reveal mt-8">
+      <svg viewBox="0 0 700 290" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- Glow filters -->
+          <filter id="gb" x="-120%" y="-120%" width="340%" height="340%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <filter id="gg" x="-150%" y="-150%" width="400%" height="400%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <filter id="gw" x="-200%" y="-200%" width="500%" height="500%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="12" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <!-- Path gradient: blue → gold → silver/white -->
+          <linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%"   stop-color="#3b82f6" stop-opacity="0.55"/>
+            <stop offset="30%"  stop-color="#60a5fa" stop-opacity="0.85"/>
+            <stop offset="50%"  stop-color="#FFBF00" stop-opacity="1"/>
+            <stop offset="70%"  stop-color="#cbd5e1" stop-opacity="0.85"/>
+            <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.55"/>
+          </linearGradient>
+          <!-- Dot grid pattern -->
+          <pattern id="dgrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+            <circle cx="14" cy="14" r="0.75" fill="#ffffff" opacity="0.07" pointer-events="none"/>
+          </pattern>
+        </defs>
+
+        <!-- Dark background -->
+        <rect width="700" height="290" rx="16" fill="#080e1e"/>
+        <!-- Dot grid overlay -->
+        <rect width="700" height="290" rx="16" fill="url(#dgrid)"/>
+
+        <!-- Zone color washes -->
+        <rect x="0"   y="0" width="233" height="290" rx="16" fill="#1d4ed8" opacity="0.055"/>
+        <ellipse cx="350" cy="148" rx="160" ry="96" fill="#FFBF00" opacity="0.055"/>
+        <rect x="467" y="0" width="233" height="290" rx="16" fill="#94a3b8" opacity="0.04"/>
+
+        <!-- Zone divider dashes -->
+        <line x1="233" y1="52" x2="233" y2="225" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="4 5"/>
+        <line x1="467" y1="52" x2="467" y2="225" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="4 5"/>
+
+        <!-- Page title -->
+        <text x="350" y="28" fill="#e2e8f0" font-size="10.5" font-family="'JetBrains Mono',monospace" letter-spacing="3.5" font-weight="500" text-anchor="middle" opacity="0.82">THE ENTERPRISE JOURNEY WE ENGINEER</text>
+
+        <!-- Zone labels -->
+        <text x="52"  y="54" fill="#60a5fa" font-size="9" font-family="'JetBrains Mono',monospace" letter-spacing="2.5" font-weight="600" opacity="0.9">TODAY</text>
+        <text x="350" y="54" fill="#FFBF00" font-size="9" font-family="'JetBrains Mono',monospace" letter-spacing="2.5" font-weight="600" text-anchor="middle" opacity="0.9">BRIDGE</text>
+        <text x="622" y="54" fill="#94a3b8" font-size="9" font-family="'JetBrains Mono',monospace" letter-spacing="2.5" font-weight="600" text-anchor="end" opacity="0.9">FUTURE</text>
+
+        <!-- ── JOURNEY PATH ──
+             Gentle S-curve: Cloud → AI → Confidential Computing → PQC → Quantum -->
+        <!-- Wide glow underneath -->
+        <path id="jp"
+          d="M 88,158 C 140,146 182,140 238,143 C 294,146 316,158 350,155 C 384,152 412,133 462,136 C 512,139 548,150 592,150"
+          fill="none" stroke="url(#pg)" stroke-width="14" stroke-linecap="round" opacity="0.13"/>
+        <!-- Crisp path line -->
+        <path
+          d="M 88,158 C 140,146 182,140 238,143 C 294,146 316,158 350,155 C 384,152 412,133 462,136 C 512,139 548,150 592,150"
+          fill="none" stroke="url(#pg)" stroke-width="2.5" stroke-linecap="round"/>
+
+        <!-- ── NODE 1: Cloud (blue) ── -->
+        <circle cx="88" cy="158" r="22" fill="#3b82f6" opacity="0" pointer-events="none">
+          <animate attributeName="r"       values="9;24;9"    dur="3s"   repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.28;0;0.28" dur="3s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="88" cy="158" r="5.5" fill="#60a5fa" filter="url(#gb)" pointer-events="none">
+          <animate attributeName="r" values="5;7;5" dur="3s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="88" cy="158" r="3" fill="#ffffff" opacity="0.95" pointer-events="none"/>
+        <text id="j-cloud" class="jtip" x="88"  y="186" fill="#94a3b8" font-size="11" font-family="Inter,sans-serif" text-anchor="middle" pointer-events="none" text-decoration="underline" style="text-decoration-style:dashed">Cloud</text>
+
+        <!-- ── NODE 2: AI (blue) ── -->
+        <circle cx="238" cy="143" r="22" fill="#60a5fa" opacity="0" pointer-events="none">
+          <animate attributeName="r"       values="9;24;9"    dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.28;0;0.28" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="238" cy="143" r="5.5" fill="#60a5fa" filter="url(#gb)" pointer-events="none">
+          <animate attributeName="r" values="5;7;5" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="238" cy="143" r="3" fill="#ffffff" opacity="0.95" pointer-events="none"/>
+        <text id="j-ai" class="jtip" x="238" y="171" fill="#94a3b8" font-size="11" font-family="Inter,sans-serif" text-anchor="middle" pointer-events="none" style="text-decoration:underline;text-decoration-style:dashed">AI</text>
+
+        <!-- ── NODE 3: Confidential Computing (GOLD — hero node) ── -->
+        <!-- Ambient glow -->
+        <circle cx="350" cy="155" r="42" fill="#FFBF00" opacity="0.07" pointer-events="none">
+          <animate attributeName="r"       values="32;52;32"   dur="2.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.07;0.03;0.07" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <!-- Pulse ring -->
+        <circle cx="350" cy="155" r="14" fill="none" stroke="#FFBF00" stroke-width="1.5" opacity="0" pointer-events="none">
+          <animate attributeName="r"       values="10;32;10"  dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.6;0;0.6"  dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
+        </circle>
+        <!-- Node dot -->
+        <circle cx="350" cy="155" r="7" fill="#FFBF00" filter="url(#gg)" pointer-events="none">
+          <animate attributeName="r" values="6;8.5;6" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="350" cy="155" r="3.5" fill="#ffffff" opacity="0.98" pointer-events="none"/>
+        <text id="j-cc" class="jtip" x="350" y="185" fill="#FFBF00" font-size="11.5" font-family="Inter,sans-serif" text-anchor="middle" font-weight="600" pointer-events="none" style="text-decoration:underline;text-decoration-style:dashed;text-decoration-color:#FFBF00">Confidential Computing</text>
+
+        <!-- ── NODE 4: PQC ── -->
+        <circle cx="462" cy="136" r="22" fill="#cbd5e1" opacity="0" pointer-events="none">
+          <animate attributeName="r"       values="9;24;9"    dur="4s"  begin="1.4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.22;0;0.22" dur="4s" begin="1.4s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="462" cy="136" r="5.5" fill="#cbd5e1" opacity="0.75" pointer-events="none">
+          <animate attributeName="r" values="5;7;5" dur="4s" begin="1.4s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="462" cy="136" r="3" fill="#ffffff" opacity="0.75" pointer-events="none"/>
+        <text id="j-pqc" class="jtip" x="462" y="164" fill="#94a3b8" font-size="11" font-family="Inter,sans-serif" text-anchor="middle" pointer-events="none" style="text-decoration:underline;text-decoration-style:dashed">PQC</text>
+
+        <!-- ── NODE 5: Quantum ── -->
+        <circle cx="592" cy="150" r="26" fill="#f1f5f9" opacity="0" pointer-events="none">
+          <animate attributeName="r"       values="10;30;10"  dur="3.2s" begin="2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.18;0;0.18" dur="3.2s" begin="2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="592" cy="150" r="5.5" fill="#f1f5f9" filter="url(#gw)" opacity="0.82" pointer-events="none">
+          <animate attributeName="r" values="5;7.5;5" dur="3.2s" begin="2s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="592" cy="150" r="3" fill="#ffffff" opacity="0.9" pointer-events="none"/>
+        <text id="j-q" class="jtip" x="592" y="178" fill="#94a3b8" font-size="11" font-family="Inter,sans-serif" text-anchor="middle" pointer-events="none" style="text-decoration:underline;text-decoration-style:dashed">Quantum</text>
+
+        <!-- ── MOVING LIGHT — travels the path continuously ── -->
+        <!-- Outer halo -->
+        <circle r="20" fill="#FFBF00" opacity="0.14" filter="url(#gg)" pointer-events="none">
+          <animateMotion dur="8s" repeatCount="indefinite" rotate="none"><mpath href="#jp"/></animateMotion>
+        </circle>
+        <!-- Mid glow -->
+        <circle r="9" fill="#ffffff" opacity="0.45" pointer-events="none">
+          <animateMotion dur="8s" repeatCount="indefinite" rotate="none"><mpath href="#jp"/></animateMotion>
+        </circle>
+        <!-- Bright core -->
+        <circle r="3.5" fill="#ffffff" opacity="0.95" pointer-events="none">
+          <animateMotion dur="8s" repeatCount="indefinite" rotate="none"><mpath href="#jp"/></animateMotion>
+          <animate attributeName="opacity" values="0.95;0.6;0.95" dur="0.6s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Bottom caption -->
+        <text x="350" y="252" fill="#a0aec0" font-size="12.5" font-family="Inter,sans-serif" text-anchor="middle">
+          Cloud → AI → Confidential Computing → PQC → <tspan fill="#FFBF00">Quantum</tspan>
+        </text>
+      
+      </svg>
+    </div>
+
+    <!-- Journey node cards -->
+    <div class="journey-cards reveal mt-8">
+      <div class="jcard">
+        <div class="jcard-zone">TODAY</div>
+        <div class="jcard-title">Current Enterprise</div>
+        <ul class="jcard-list">
+          <li>Cloud &amp; data platforms</li>
+          <li>Classical security stack</li>
+          <li>Traditional AI workloads</li>
+        </ul>
+      </div>
+      <div class="jcard">
+        <div class="jcard-zone">TODAY → BRIDGE</div>
+        <div class="jcard-title">AI Infrastructure</div>
+        <ul class="jcard-list">
+          <li>AI model training &amp; inference</li>
+          <li>Data pipelines at scale</li>
+          <li>Embeddings &amp; agentic systems</li>
+        </ul>
+      </div>
+      <div class="jcard jcard-gold">
+        <div class="jcard-zone">BRIDGE</div>
+        <div class="jcard-title">Confidential Computing</div>
+        <ul class="jcard-list">
+          <li>Confidential Computing + TEEs</li>
+          <li>Confidential AI — model &amp; data protection</li>
+          <li>PQC-secure transport &amp; crypto-agility</li>
+        </ul>
+      </div>
+      <div class="jcard">
+        <div class="jcard-zone">BRIDGE → FUTURE</div>
+        <div class="jcard-title">Quantum Security</div>
+        <ul class="jcard-list">
+          <li>Post-Quantum Cryptography (NIST PQC)</li>
+          <li>FIPS 203 / 204 / 205 migration</li>
+          <li>Crypto-agile PKI &amp; TLS</li>
+        </ul>
+      </div>
+      <div class="jcard">
+        <div class="jcard-zone">FUTURE</div>
+        <div class="jcard-title">Quantum Ready</div>
+        <ul class="jcard-list">
+          <li>PQC-protected systems</li>
+          <li>Hybrid quantum workloads</li>
+          <li>Quantum advantage engineering</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PLATFORMS ══ -->
+<section id="platforms" class="section">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Platforms We Build On</div>
+      <h2>We engineer on leading platforms.</h2>
+      <p class="mt-4" style="max-width:540px">We own no infrastructure. Your data stays in your tenancy, on your accounts, under your controls. We bring the engineering, patterns, and accelerators.</p>
+    </div>
+    <div class="mt-8">
+      <div class="platform-section reveal reveal-delay-1">
+        <div class="platform-section-title">Cloud &amp; Confidential</div>
+        <div class="plat-chips">
+          <span class="plat-chip">AWS Nitro Enclaves</span><span class="plat-chip">Azure Confidential Computing</span><span class="plat-chip">Google Cloud Confidential</span><span class="plat-chip">IBM Cloud</span><span class="plat-chip">Confidential.ai</span>
+        </div>
+      </div>
+      <div class="platform-section reveal reveal-delay-2" style="margin-top:24px">
+        <div class="platform-section-title">Silicon</div>
+        <div class="plat-chips">
+          <span class="plat-chip">Intel TDX / SGX</span><span class="plat-chip">AMD SEV-SNP</span><span class="plat-chip">NVIDIA H100 / H200 Confidential</span><span class="plat-chip">ARM CCA</span>
+        </div>
+      </div>
+      <div class="platform-section reveal reveal-delay-3" style="margin-top:24px">
+        <div class="platform-section-title">Quantum &amp; PQC</div>
+        <div class="plat-chips">
+          <span class="plat-chip">IBM Quantum</span><span class="plat-chip">AWS Braket</span><span class="plat-chip">Azure Quantum</span><span class="plat-chip">Qiskit</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GLOSSARY hidden — tooltips active -->
+<section id="glossary" aria-hidden="true"></section>
+
+<!-- ══ FAQ ══ -->
+<section id="faq" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <div class="eyebrow" style="justify-content:center">Frequently Asked</div>
+      <h2>What people ask before they call us.</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-question">Is Acxelin Quantum a hardware or cloud provider?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">No. We are not a hardware company, cloud provider, cybersecurity vendor, research lab, or training company. We are an engineering and system-integration partner that designs, builds, secures, deploys, and operates Confidential Computing, PQC, and Quantum solutions on platforms you already trust — AWS, Azure, Google Cloud, IBM, NVIDIA, Intel, AMD, Confidential.ai, and quantum providers.</div></div></div>
+      <div class="faq-item"><button class="faq-question">What exactly do you deliver?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">Four outcomes: Trusted AI Infrastructure (secure training, inference, and model protection), Quantum Security Readiness (PQC migration, crypto-agility, FIPS 203/204/205 adoption), Quantum Solutions Engineering (algorithms, QML, hybrid workloads), and Enterprise Architecture for emerging technologies (roadmap, governance, modernization).</div></div></div>
+      <div class="faq-item"><button class="faq-question">Why should an enterprise act on PQC today?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">Because of Harvest Now, Decrypt Later. Encrypted traffic and archives captured today can be decrypted after Q-Day. NSA CNSA 2.0, NIST, and EU regulators have already published quantum-safe migration deadlines. Any data with a multi-year secrecy lifetime is already exposed.</div></div></div>
+      <div class="faq-item"><button class="faq-question">Do you work with small and mid-sized companies, or only large enterprises?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">Both. Startups use us to embed trusted AI and quantum-safe foundations from day one. Mid-market and large enterprises use us for assessment, migration planning, and full implementation across multi-cloud environments.</div></div></div>
+      <div class="faq-item"><button class="faq-question">Which industries do you serve?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">Financial services, healthcare and life sciences, public sector and defense, telecommunications, energy, and any organization handling regulated data or building AI systems that must be auditable and trusted.</div></div></div>
+      <div class="faq-item"><button class="faq-question">Cloud, on-premises, or hybrid?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">All three. We deliver on AWS, Azure, Google Cloud, IBM Cloud, on-premises silicon (Intel TDX, AMD SEV, NVIDIA H100 CC), and hybrid topologies. Your data and workloads remain in your accounts and your tenancy.</div></div></div>
+      <div class="faq-item"><button class="faq-question">How do engagements typically start?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">A short discovery call followed by a focused readiness assessment — quantum-risk and crypto inventory, or a trusted-AI architecture review. From there we move to a scoped pilot, then production rollout with your teams.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="contact-hero reveal">
+      <div class="eyebrow" style="justify-content:center">Let's Talk</div>
+      <h2>Building Trusted AI? Preparing for Quantum Security?</h2>
+      <p class="mt-4">Tell us where you are on the journey. A 30-minute call with our engineering team is usually enough to point you at the right first step.</p>
+    </div>
+
+    <!-- Horizontal 4-item row -->
+    <div class="cinfo-row reveal">
+      <a href="tel:+14088166610" class="cinfo">
+        <div class="cinfo-icon">📞</div>
+        <div class="cinfo-label">Call Us</div>
+        <div class="cinfo-val">+1 (408) 816-6610</div>
+        <div class="cinfo-sub">Mon–Fri · 9AM–5PM PST</div>
+      </a>
+      <a href="mailto:info@acxelinquantum.com" class="cinfo">
+        <div class="cinfo-icon">✉️</div>
+        <div class="cinfo-label">Email Us</div>
+        <div class="cinfo-val">info@acxelinquantum.com</div>
+        <div class="cinfo-sub">Reply within 24 hours</div>
+      </a>
+      <div class="cinfo">
+        <div class="cinfo-icon">📍</div>
+        <div class="cinfo-label">Visit Us</div>
+        <div class="cinfo-val">691 S Milpitas Blvd, Ste 217</div>
+        <div class="cinfo-sub">Milpitas, CA 95035</div>
+      </div>
+      <!-- Book a Meeting — scrolls to form -->
+      <a href="#contact-form" class="cinfo cinfo-book" onclick="event.preventDefault();document.getElementById('contact-form').scrollIntoView({behavior:'smooth'})">
+        <div class="cinfo-icon">📅</div>
+        <div class="cinfo-label">Book a Meeting</div>
+        <div class="cinfo-val">Free 30-min Consultation ↓</div>
+        <div class="cinfo-sub">Fill the form below</div>
+      </a>
+    </div>
+
+    <!-- Compact form -->
+    <div class="form-wrap reveal reveal-delay-1" id="contact-form">
+      <div id="form-content">
+        <h3>Schedule a Consultation</h3>
+        <p>Fields marked <span style="color:var(--red)">*</span> are required.</p>
+        <form id="cform" novalidate>
+          <div class="fgrid">
+            <div class="ffield"><label class="flabel" for="ff1">First Name<em>*</em></label><input class="finput" id="ff1" type="text" placeholder="Jane" autocomplete="given-name"><div class="ferr" id="e1"></div></div>
+            <div class="ffield"><label class="flabel" for="ff2">Last Name<em>*</em></label><input class="finput" id="ff2" type="text" placeholder="Smith" autocomplete="family-name"><div class="ferr" id="e2"></div></div>
+            <div class="ffield"><label class="flabel" for="ff3">Work Email<em>*</em></label><input class="finput" id="ff3" type="email" placeholder="jane@company.com" autocomplete="email"><div class="ferr" id="e3"></div></div>
+            <div class="ffield"><label class="flabel" for="ff4">Phone<em>*</em></label><input class="finput" id="ff4" type="tel" placeholder="+1 (415) 555-0100" autocomplete="tel"><div class="ferr" id="e4"></div></div>
+            <div class="ffield"><label class="flabel" for="ff5">Company<em>*</em></label><input class="finput" id="ff5" type="text" placeholder="Acme Corp" autocomplete="organization"><div class="ferr" id="e5"></div></div>
+            <div class="ffield"><label class="flabel" for="ff6">Role / Title</label><input class="finput" id="ff6" type="text" placeholder="CISO, CTO, Architect…" autocomplete="organization-title"><div class="ferr"></div></div>
+            <div class="ffield fgrid-full"><label class="flabel" for="ff7">Area of Interest</label>
+              <select class="fselect" id="ff7"><option value="">Select one…</option><option>Trusted AI Infrastructure</option><option>Quantum Security Readiness (PQC)</option><option>Quantum Solutions Engineering</option><option>Enterprise Architecture</option><option>Not sure yet</option></select><div class="ferr"></div></div>
+            <div class="ffield fgrid-full"><label class="flabel" for="ff8">Message</label><textarea class="ftextarea" id="ff8" placeholder="Briefly describe your challenge or question…"></textarea><div class="ferr"></div></div>
+            <div class="fgrid-full"><button type="submit" class="fsubmit">Send Message →</button></div>
+          </div>
+        </form>
+      </div>
+      <div class="form-success" id="form-success">
+        <div class="form-success-icon">✓</div>
+        <h4>Message received!</h4>
+        <p>We'll be in touch within 24 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="images/AQ-logo.png" alt="Acxelin Quantum" onerror="this.style.display='none'"></div>
+        <p class="footer-tagline">Acxelin Quantum helps enterprises build Trusted AI and become Quantum Ready — engineering Confidential Computing, PQC, and Quantum solutions on the platforms you already trust.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="#" class="social-link" aria-label="X / Twitter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-link" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="#" class="social-link" aria-label="GitHub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <div class="footer-links">
+          <a href="#solutions">Explore Solutions</a><a href="#why-now">Why Now</a><a href="#how">How We Work</a><a href="#platforms">Platforms</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <div class="footer-links">
+          <a href="#solutions">Trusted AI Infrastructure</a><a href="#solutions">Quantum Security Readiness</a><a href="#solutions">Quantum Engineering</a><a href="#solutions">Enterprise Architecture</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-links">
+          <a href="tel:+14088166610">+1 (408) 816-6610</a>
+          <a href="mailto:info@acxelinquantum.com">info@acxelinquantum.com</a>
+          <a style="color:#475569;cursor:default;line-height:1.6">691 S Milpitas Blvd<br>Ste 217, Milpitas CA 95035</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-bottom-text">© 2026 Acxelin Quantum LLC. All rights reserved.</span>
+      <span class="footer-group">Acxelin Group · <span>Trusted AI Delivered Outcomes</span></span>
+    </div>
+  </div>
+</footer>
+
+<button id="scroll-top" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+/* ── Nav ── */
+const nav=document.getElementById('nav'),hbg=document.getElementById('hamburger'),mm=document.getElementById('mobile-menu');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>20);document.getElementById('scroll-top').classList.toggle('show',scrollY>400);},{passive:true});
+hbg.addEventListener('click',()=>mm.classList.toggle('open'));
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
+
+/* ── Active nav ── */
+document.querySelectorAll('section[id]').forEach(s=>{
+  new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.nav-link').forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id));}),{rootMargin:'-40% 0px -55% 0px'}).observe(s);
+});
+
+/* ── Scroll reveal ── */
+document.querySelectorAll('.reveal').forEach(r=>{
+  new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');}),{threshold:.07}).observe(r);
+});
+
+
+/* ── Tooltip system — single mouse-following card, zero CSS inheritance ── */
+(function initTooltips(){
+  // Create one shared floating div; appended to body so it has NO inherited styles
+  const tip = document.createElement('div');
+  tip.id = 'page-tip';
+  document.body.appendChild(tip);
+  window._pageTip = tip; // share with journey tooltip below
+
+  const PAD = 16;
+
+  function moveTip(e){
+    const vw=window.innerWidth, vh=window.innerHeight;
+    const tw=tip.offsetWidth,   th=tip.offsetHeight;
+    let x = e.clientX + 18, y = e.clientY - th/2;
+    if(x + tw > vw - PAD) x = e.clientX - tw - 18;
+    if(y < PAD)            y = PAD;
+    if(y + th > vh - PAD) y = vh - th - PAD;
+    tip.style.left = x + 'px';
+    tip.style.top  = y + 'px';
+  }
+  function hideTip(){ tip.style.display = 'none'; }
+
+  document.querySelectorAll('.tt[data-term]').forEach(el=>{
+    el.addEventListener('mouseenter', e=>{
+      tip.innerHTML =
+        '<span class="ptip-term">' + el.dataset.term + '</span>' +
+        '<span class="ptip-def">'  + el.dataset.def  + '</span>';
+      tip.style.display = 'block';
+      moveTip(e);
+    });
+    el.addEventListener('mousemove',  moveTip);
+    el.addEventListener('mouseleave', hideTip);
+    el.addEventListener('focus', ()=>{
+      tip.innerHTML =
+        '<span class="ptip-term">' + el.dataset.term + '</span>' +
+        '<span class="ptip-def">'  + el.dataset.def  + '</span>';
+      const r = el.getBoundingClientRect();
+      tip.style.display = 'block';
+      setTimeout(()=>{
+        tip.style.left = Math.min(r.left, window.innerWidth - tip.offsetWidth - PAD) + 'px';
+        tip.style.top  = Math.max(PAD, r.top - tip.offsetHeight - 10) + 'px';
+      }, 0);
+    });
+    el.addEventListener('blur', hideTip);
+  });
+})();
+
+/* ── FAQ accordion ── */
+document.querySelectorAll('.faq-question').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.closest('.faq-item'),open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+});
+
+/* ── "Quantum" → dark gold (auto-wrap text nodes) ── */
+(function wq(el){
+  Array.from(el.childNodes).forEach(n=>{
+    if(n.nodeType===3&&n.textContent.includes('Quantum')){
+      const f=document.createDocumentFragment();
+      n.textContent.split(/(Quantum)/g).forEach(p=>{
+        if(p==='Quantum'){const s=document.createElement('span');s.className='q-word';s.textContent='Quantum';f.appendChild(s);}
+        else f.appendChild(document.createTextNode(p));
+      });
+      n.parentNode.replaceChild(f,n);
+    }else if(n.nodeType===1){
+      const t=n.tagName,c=n.className||'';
+      if(!['SCRIPT','STYLE','INPUT','TEXTAREA','SELECT','META','TITLE'].includes(t)&&!c.includes('q-word')&&!c.includes('hero-q')&&!c.includes('hero-ready')&&!c.includes('tt-popup'))wq(n);
+    }
+  });
+})(document.body);
+
+/* ── Form validation ── */
+const cform=document.getElementById('cform');
+if(cform){
+  const rules={ff1:{req:true,min:2,label:'First name',errId:'e1'},ff2:{req:true,min:2,label:'Last name',errId:'e2'},ff3:{req:true,email:true,label:'Work email',errId:'e3'},ff4:{req:true,phone:true,label:'Phone',errId:'e4'},ff5:{req:true,min:2,label:'Company',errId:'e5'}};
+  function vf(id){
+    const r=rules[id];if(!r)return true;
+    const el=document.getElementById(id),errEl=document.getElementById(r.errId),v=el.value.trim();
+    let msg='';
+    if(r.req&&!v)msg=r.label+' is required.';
+    else if(r.min&&v.length<r.min)msg=r.label+' is too short.';
+    else if(r.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v))msg='Enter a valid email address.';
+    else if(r.phone&&!/^\+?[\d\s\-\(\)\.]{7,20}$/.test(v))msg='Enter a valid phone number.';
+    el.classList.toggle('err',!!msg);
+    if(errEl)errEl.textContent=msg;
+    return!msg;
+  }
+  Object.keys(rules).forEach(id=>{
+    const el=document.getElementById(id);
+    if(el){el.addEventListener('blur',()=>vf(id));el.addEventListener('input',()=>{if(el.classList.contains('err'))vf(id);});}
+  });
+  cform.addEventListener('submit',e=>{
+    e.preventDefault();
+    const ok=Object.keys(rules).map(id=>vf(id)).every(Boolean);
+    if(ok){document.getElementById('form-content').style.display='none';document.getElementById('form-success').style.display='block';}
+    else{const first=cform.querySelector('.err');if(first)first.scrollIntoView({behavior:'smooth',block:'center'});}
+  });
+}
+
+</script>
+
+
+</body>
+</html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
